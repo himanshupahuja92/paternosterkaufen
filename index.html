@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Paternoster</title>
+      <link rel="icon" href="assets/images/logo-dark.svg" sizes="125X125" type="image/svg">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+      <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+      <link rel="stylesheet" type="text/css" href="assets/css/swiper-bundle.min.css" />
+      <link rel="stylesheet" type="text/css" href="assets/css/animate.css"/>
+      <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+   </head>
+   <body>
+      <header>
+         <nav class="navbar  fixed-top navbar-expand-xl py-lg-0 px-xxl-5 px-xl-4  py-3"  id="mainNavbar">
+            <div class="container-fluid">
+               <!-- Logo -->
+               <a href="/" class="navbar-brand">
+               <img src="assets/images/logo-dark.svg" alt="Ventoro.ai Logo"  class="dark-logo">
+               </a>
+               <!-- Mobile Toggle Button -->
+               <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+               <span class="navbar-toggler-icon"></span>
+               </button>
+               <!-- Navigation Menu and User Section -->
+               <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                  <div class="offcanvas-header">
+                     <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+                     <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                  </div>
+                  <div class="offcanvas-body">
+                     <ul class="navbar-nav ms-auto nav-menu-items">
+                        <li class="nav-item"><a href="#Ihre" class="nav-link">Deine Vorteile</a></li>
+                        <li class="nav-item"><a href="#funktionen" class="nav-link">Funktionen</a></li>
+                        <li class="nav-item"><a href="#Über" class="nav-link">Über Uns</a></li>
+                        <li class="nav-item"><a href="#wie" class="nav-link">Zeit & Geld sparen</a></li>
+                        <li class="nav-item"><a href="#Arbeit" class="nav-link">Men at work</a></li>
+                        <li class="nav-item"><a href="#vorteilet" class="nav-link">Zielgruppen</a></li>
+                        <li class="nav-item"><a href="#preis" class="nav-link">Preis</a></li>
+                        <li class="nav-item"><a href="#historie" class="nav-link">Historie</a></li>
+                        <li class="nav-item"><a href="#häufig" class="nav-link">FAQ</a></li>
+                        <li class="nav-item"><a href="#netzwerk" class="nav-link">Netzwerk</a></li>
+                        <li class="nav-item"><a href="#kontakt" class="nav-link">Kontakt</a></li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+      <!-- header section with title and add new button -->
+      <section class="hero-section align-items-end d-flex">
+         <div class="container">
+            <div class="row align-items-end wow fadeInUp" data-wow-duration="0.5s" data-wow-delay="0.5s">
+               <div class="col-12 ">
+                  <img src="assets/images/white-logo.svg" class="img-fluid mb-lg-5 mb-4" alt="logo">
+                  <h1 class="hero-title">
+                     Paternoster Lagersystem für effiziente Lagerlogistik
+                  </h1>
+               </div>
+               <div class="col-xl-9">
+                  <p class="hero-desc">
+                     Die vertikalen (VLM) und horizontalen (HCM) Lagersysteme bringen Tablare automatisch zur Entnahmeöffnung – für mehr Lagerdichte, kürzere Laufwege und saubere Bestände.
+                  </p>
+               </div>
+               <div class="col-xl-3 text-xl-end mt-4 mt-xl-0">
+                  <a href="https://www.komplett-konzept.de/lagerlogistik/Paternoster" target="_blank" class="btn btn-primary">Aktuelle Angebote</a>
+               </div>
+            </div>
+         </div>
+      </section>
+      <section class="benefits-section pt-lg-100 pb-lg-80 py-50" id="Ihre">
+         <div class="container">
+            <h2 class="mb-6  wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">Deine Vorteile</h2>
+            <div class="benefits-wrapper wow fadeInUp" data-wow-duration="0.5s" data-wow-delay="0.5s">
+               <div class="benefit-card active">
+                  <img src="assets/images/benefit-icon01.svg" class="icon">
+                  <h4>Raumhöhe statt Regalflächen</h4>
+                  <span class="line"></span>
+                  <p class="desc">
+                     Durch die vertikale Lagerung im „Turm“ wird die vorhandene Raumhöhe 
+                     optimal genutzt. Dadurch entsteht deutlich mehr Lagerkapazität auf derselben Grundfläche. Gleichzeitig bleibt wertvolle Arbeits- und Produktionsfläche frei.
+                  </p>
+               </div>
+               <div class="benefit-card">
+                  <img src="assets/images/benefit-icon02.svg" class="icon">
+                  <h4>Ware-zur-Person statt umgekehrt</h4>
+                  <span class="line"></span>
+                  <p class="desc">Die benötigte Ware wird automatisch zum Mitarbeiter gebracht. Lange Laufwege und Suchzeiten im Lager entfallen. Das steigert Effizienz und reduziert körperliche Belastung erheblich.</p>
+               </div>
+               <div class="benefit-card">
+                  <img src="assets/images/benefit-icon03.svg" class="icon">
+                  <h4>Schnellere Einlagerung, stabilere Prozesse</h4>
+                  <span class="line"></span>
+                  <p class="desc">Automatisierte Abläufe sorgen für eine deutlich schnellere Ein- und Auslagerung. Artikel werden strukturiert verwaltet und sind sofort auffindbar. Dadurch werden Arbeitsabläufe stabiler und Fehler und Fehlbestände reduziert. </p>
+               </div>
+               <div class="benefit-card">
+                  <img src="assets/images/benefit-icon04.svg" class="icon">
+                  <h4>Bestandskontrolle und Integration</h4>
+                  <span class="line"></span>
+                  <p class="desc">Alle Warenbewegungen können digital erfasst werden und sind jederzeit nachvollziehbar. Bestände können in Echtzeit kontrolliert werden. Eine Anbindung an bestehende Warenwirtschafts- oder ERP-Systeme ist problemlos möglich.</p>
+               </div>
+               <div class="benefit-card">
+                  <img src="assets/images/benefit-icon05.svg" class="icon">
+                  <h4>Schutz und Zugriffssicherheit</h4>
+                  <span class="line"></span>
+                  <p class="desc">Die Ware wird in einem geschlossenen System gelagert und geschützt aufbewahrt. Zugriffe können gezielt gesteuert und dokumentiert werden. Dadurch werden Diebstahl, Fehlentnahmen und Beschädigungen reduziert und die Ware verschmutzt nicht.</p>
+               </div>
+            </div>
+         </div>
+      </section>
+      <section class="functions-section" id="funktionen">
+         <h2 class=" container text-white mb-6 wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">Funktionen</h2>
+         <div class="function-list wow fadeIn" data-wow-duration="0.6s" data-wow-delay="0.6s">
+            <div class="function-item active " data-img="assets/images/img1.jpg">
+               <div class="container">
+                  <div class="function-inner">
+                     <span class="number">1</span>
+                     <div class="h3">Tablare/Trays in zwei Säulen + zentraler Lift/Extraktor zur Ein-/Auslagerung einzelner Ebenen</div>
+                  </div>
+               </div>
+            </div>
+            <div class="function-item" data-img="assets/images/img2.jpg">
+               <div class="container">
+                  <div class="function-inner">
+                     <span class="number">2</span>
+                     <div class="h3">Bedienöffnung in ergonomischer Höhe zur einfachen Entnahme/Einlagerung von Ware</div>
+                  </div>
+               </div>
+            </div>
+            <div class="function-item" data-img="assets/images/img3.jpg">
+               <div class="container">
+                  <div class="function-inner">
+                     <span class="number">3</span>
+                     <div class="h3">Höhenoptimierte dynamische Lagerung (z.B. dynamische Fachhöhen zur Verdichtung)</div>
+                  </div>
+               </div>
+            </div>
+            <div class="function-item" data-img="assets/images/img4.jpg">
+               <div class="container">
+                  <div class="function-inner">
+                     <span class="number">4</span>
+                     <div class="h3">Mehrere Bedienöffnungen ermöglichen zeitgleiches Arbeiten mehrerer Personen</div>
+                  </div>
+               </div>
+            </div>
+            <div class="function-item" data-img="assets/images/img5.jpg">
+               <div class="container">
+                  <div class="function-inner">
+                     <span class="number">5</span>
+                     <div class="h3">Software-Optionen - vom einfachen manuellen Lift bis hin zur vollen ERP-Integration (z.B. SAP) für organisierte Artikel- und Auftragsbearbeitung</div>
+                  </div>
+               </div>
+            </div>
+            <div class="function-item" data-img="assets/images/img6.jpg">
+               <div class="container">
+                  <div class="function-inner">
+                     <span class="number">6</span>
+                     <div class="h3">Modular erweiterbar zur Anpassung an zukünftige Anforderungen.</div>
+                  </div>
+               </div>
+            </div>
+            <div class="function-item" data-img="assets/images/img7.jpg">
+               <div class="container">
+                  <div class="function-inner">
+                     <span class="number">7</span>
+                     <div class="h3">Sicherheits-/CE-Nachweis via Risikobeurteilung nach Normenmethodik (z. B. ISO 12100) und relevante Sicherheitsnormen (z. B. EN 15095 für Umlaufregale und Lagerlifte).</div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="function-image wow fadeIn" 
+     data-wow-duration="0.6s" 
+     data-wow-delay="0.6s">
+            <img id="featureImage" src="assets/images/img1.jpg">
+         </div>
+      </section>
+      <section class="pt-lg-100 pb-lg-0 pt-50" id="Über">
+         <div class="container">
+            <div class="row wow fadeInUp" data-wow-duration="0.5s" data-wow-delay="0.5s">
+               <div class="col-12">
+                  <h2 class="mb-4">Komplett Konzept .....bei uns ist der Name Programm</h2>
+                  <p>Unsere Spezialisten demontieren nicht nur, sondern wir liefern mit unseren eigenen Fahrzeugen an und remontieren auf Wunsch europaweit. Wir haben ständig gebrauchte und neue Lagersysteme aller namhaften Hersteller vorrätig.</p>
+                  <p>Darunter Kardex, Hänel (Rotomat), Modula, SSI Schäfer (Megamat), Lista, Jungheinrich oder Haro.</p>
+                  <p class="mb-lg-5 mb-4">Wir bieten sowohl vertikale (VLM) als auch horizontale (HCM) Lagersysteme an um deinem Bedarf an optimierter Lagerflächennutzung zu entsprechen. Somit erreichst du eine größere Lagerdichte und für deine Mitarbeiter kürzere Laufwege.</p>
+                  <img src="assets/images/truck-bg-img.jpg" class="img-fluid rounded-4" >
+               </div>
+            </div>
+         </div>
+      </section>
+      <section class="how-work-section pt-lg-80 pb-lg-80 py-50" id="wie">
+         <div class="container">
+            <h2 class="section-title mb-lg-3 mb-2 wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">Wie dir Paternoster helfen, Zeit und Geld zu sparen</h2>
+
+            <p class="wow fadeIn" data-wow-duration="0.6s" data-wow-delay="0.6s">Paternoster bieten an sich schon viele Vorteile in der Lagerlogistik. Der Vorteil, den wir dir bringen: </p>
+            <ul class="mb-lg-5 mb-4 wow fadeIn" data-wow-duration="0.6s" data-wow-delay="0.6s">
+               <li><i class="fa fa-long-arrow-right me-2"></i> Eine große Auswahl - finde genau den passenden Paternoster für deinen Bedarf!</li>
+               <li><i class="fa fa-long-arrow-right me-2"></i> Schnelle und sichere Vorbereitung auf den Versand - die Paternoster kommen unbeschadet bei dir an! </li>
+               <li><i class="fa fa-long-arrow-right me-2"></i> Top-Deals - wir bieten dir beste Preise, sowohl für neue als auch gebrauchte Paternoster! </li>
+               <li><i class="fa fa-long-arrow-right me-2"></i> Angebot zur Montage - kein Aufwand für dich, wir sorgen dafür, dass der Paternoster bei dir aufgebaut wird!</li>
+            </ul>
+            <div class="row g-4 wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">
+               <!-- ITEM 1 -->
+               <div class="col-xl-3 col-md-6">
+                  <div class="work-card">
+                     <div class="card-img">
+                        <img src="assets/images/process01.png" alt="">
+                     </div>
+                     <div class="card-content">
+                        <p>
+                           <strong>Paternoster</strong> ist ein kompaktes, flexibel einsetzbares Lagersystem zur Lagerung und Produktion, das Lager und Kommissionieren in einem Gerät bündelt.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+               <!-- ITEM 2 -->
+               <div class="col-xl-3 col-md-6">
+                  <div class="work-card">
+                     <div class="card-img">
+                        <img src="assets/images/process02.png" alt="">
+                     </div>
+                     <div class="card-content">
+                        <p>
+                           Artikel werden vertikal auf Trays gelagert, während ein zentraler Lift Extraktor einzelne Trays gezielt zur Bedienöffnung bringt.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+               <!-- ITEM 3 -->
+               <div class="col-xl-3 col-md-6">
+                  <div class="work-card">
+                     <div class="card-img">
+                        <img src="assets/images/process03.png" alt="">
+                     </div>
+                     <div class="card-content">
+                        <p>
+                           Dadurch folgt der Prozess dem Ware-zur-Person-Prinzip: Mitarbeltende bleiben am Arbeitsplatz, das System liefert die Ware - typischerweise in ergonomischer Zugriffshohe.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+               <!-- ITEM 4 -->
+               <div class="col-xl-3 col-md-6">
+                  <div class="work-card">
+                     <div class="card-img">
+                        <img src="assets/images/process04.png" alt="">
+                     </div>
+                     <div class="card-content">
+                        <p>
+                           Abhängig von Konfiguration und IT-Landschaft kann der Lagerlift stand-alone betrieben oder in <strong>ERP/WMS</strong>-Prozesse integriert werden (z. B. SAP-Anbindung).
+                        </p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <section class="men-work pt-lg-100 pb-lg-80 py-50" id="Arbeit">
+            <div class="container">
+                 <h2 class="mb-lg-5 mb-4  wow fadeIn text-white" data-wow-duration="0.5s" data-wow-delay="0.5s">Men at work...</h2>
+                 <div class="row justify-content-center g-5 wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">
+                     <div class="col-xl-4 col-md-6">
+                        <div class="work-card">
+                           <div class="img-box"> 
+                              <img src="assets/images/work-card-1.jpeg" class="img-fluid">
+                           </div>
+                            <h5>Die von uns erworbenen Paternoster vor dem Demontagebeginn in der Halle unseres Kunden.</h5>
+                        </div>
+                     </div>
+                     <div class="col-xl-4 col-md-6">
+                        <div class="work-card ">
+                           <div class="img-box"> 
+                              <img src="assets/images/work-card-2.jpeg" class="img-fluid">
+                           </div>
+                            <h5>Unser Team bei der Arbeit demontiert gewohnt professionell.</h5>
+                        </div>
+                     </div>
+                     <div class="col-xl-4 col-md-6">
+                        <div class="work-card">
+                           <div class="img-box"> 
+                              <img src="assets/images/work-card-3.jpeg" class="img-fluid">
+                           </div>
+                            <h5>Die Ware wird fachgerecht gelagert und...</h5>
+                        </div>
+                     </div>
+                      <div class="col-xl-5 col-md-6">
+                        <div class="work-card">
+                           <div class="img-box"> 
+                              <img src="assets/images/work-card-4.jpeg" class="img-fluid">
+                           </div>
+                            <h5>...ist teilweise schon verkauft. Sie wird direkt für den Transport per LKW oder als Seefracht vorbereitet.</h5>
+                        </div>
+                     </div>
+                      <div class="col-xl-5 col-md-6">
+                        <div class="work-card">
+                           <div class="img-box"> 
+                              <img src="assets/images/work-card-5.jpeg" class="img-fluid">
+                           </div>
+                            <h5>Die Halle wird von uns besenrein an den Kunden übergeben. Job is done!</h5>
+                        </div>
+                     </div>
+                 </div>
+            </div>
+
+      </section>
+      <section class="target-section pt-lg-100 pb-lg-80 py-50" id="vorteilet">
+         <div class="container">
+            <h2 class="mb-4 wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">Vorteile nach Zielgruppe</h2>
+            <!-- Tabs -->
+            <ul class="nav target-tabs mb-lg-5 mb-3 wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s" id="targetTabs" role="tablist">
+               <li class="nav-item">
+                  <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab1">
+                  Logistikleiter
+                  </button>
+               </li>
+               <li class="nav-item">
+                  <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab2">
+                  Versandlogistik
+                  </button>
+               </li>
+               <li class="nav-item">
+                  <button class="nav-link active-green" data-bs-toggle="tab" data-bs-target="#tab3">
+                  Produktion / Fertigung
+                  </button>
+               </li>
+            </ul>
+            <!-- Tab Content -->
+            <div class="tab-content">
+               <!-- TAB 1 -->
+               <div class="tab-pane fade show active" id="tab1">
+                  <div class="row align-items-center g-3">
+                     <div class="col-lg-6">
+                        <h3 class="mb-4">Logistikleiter</h3>
+                        <div class="title-line"></div>
+                        <ul class="feature-list">
+                           <li> Höhere Lagerkapazität auf kleiner Fläche durch optimale Nutzung der Raumhöhe</li>
+                           <li> Schnellere Zugriffszeiten und effizientere Lagerprozesse</li>
+                           <li> Mehr Transparenz und Ordnung im Material- und Artikelbestand</li>
+                        </ul>
+                     </div>
+                     <div class="col-lg-6 text-center">
+                        <img src="assets/images/tab-img1.jpg" class="img-fluid tab-image">
+                     </div>
+                  </div>
+               </div>
+               <!-- TAB 2 -->
+               <div class="tab-pane fade" id="tab2">
+                  <div class="row align-items-center g-3">
+                     <div class="col-lg-6">
+                        <h3 class="content-title">Versandlogistik</h3>
+                        <div class="title-line"></div>
+                        <ul class="feature-list">
+                           <li> Schnellere Kommissionierung bei hoher Artikelvielfalt</li>
+                           <li> Weniger Laufwege und dadurch höhere Pick-Leistung pro Mitarbeiter</li>
+                           <li> Bessere Prozesssicherheit bei Stoßzeiten und hohem Versandvolumen</li>
+                           <li> Die Ware wird sauber und trocken gelagert, somit kann diese ohne großen Aufwand direkt versendet werden.</li>
+                        </ul>
+                     </div>
+                     <div class="col-lg-6 text-center">
+                        <img src="assets/images/tab-img2.jpg" class="img-fluid tab-image">
+                     </div>
+                  </div>
+               </div>
+               <!-- TAB 3 -->
+               <div class="tab-pane fade" id="tab3">
+                  <div class="row align-items-center g-3">
+                     <div class="col-lg-6">
+                        <h3 class="content-title">Produktion / Fertigung</h3>
+                        <div class="title-line"></div>
+                        <ul class="feature-list">
+                           <li> Material und Bauteile stehen platzsparend direkt am Einsatzort bereit</li>
+                           <li> Kürzere Bereitstellungszeiten für Teile und Werkzeuge</li>
+                           <li> Verbesserte Abläufe in der Intralogistik und weniger Suchaufwand</li>
+                           <li> Durch die saubere und trockene Lagerung bleiben Fertigungsteile geschützt vor äußeren Umständen wie Schmutz und Nässe intakt und einsatzbereit. </li>
+                        </ul>
+                     </div>
+                     <div class="col-lg-6 text-center">
+                        <img src="assets/images/tab-img3.jpg" class="img-fluid tab-image">
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <section class="price-section py-lg-100 py-50" id="preis">
+         <div class="container">
+            <div class="price-box position-relative">
+               <div class="row align-items-center">
+                  <div class="col-lg-12">
+                     <h2 class="mb-6 text-white  wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">Preis & Angebot</h2>
+                     <p class="price-text wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">
+                       Je nach deinen Anforderungen bieten wir die passenden Optionen für dein Budget. Von neuen oder kaum genutzten Lagerliften in einem Top Zustand bis hin zu preiswerten, aber dennoch verlässlichen, gebrauchten Systemen.<br>
+Wähle zwischen vertikalen Lagerliften (VLM) und horizontalen Umlaufregalen (HCM).
+                     </p>
+                     <div class="price-buttons  wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">
+                        <a href="https://www.komplett-konzept.de/lagerlogistik/Paternoster" target="_blank" class="btn btn-primary">
+                        Unsere Angebote
+                        </a>
+                        <a href="mailto:info@komplett-konzept.de" class="btn btn-light-custom">
+                        E-Mail</a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <section class="history-section pt-lg-100 pb-lg-0 py-50" id="historie">
+         <div class="container">
+            <h2 class="section-title mb-lg-5 mb-4  wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">Historie</h2>
+         </div>
+         <div class="history-slider-wrapper">
+            <div class="container history-inner">
+               <div class="swiper historySwiper">
+                  <div class="swiper-wrapper wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">
+                     <div class="swiper-slide">
+                        <div class="history-card">
+                           <video  controls loop playsinline>
+                              <source src="assets/images/history-video.mp4" type="video/mp4">
+                           </video>
+                           <h5>Unser Kollege Jay bei der Demontage von Modula Liften in Rostock 2026</h5>
+                        </div>
+                     </div>
+                     <div class="swiper-slide">
+                        <div class="history-card">
+                           <img src="assets/images/history1.jpg">
+                           <h5>Demontage bei einem der größten Automobilzulieferer weltweit. Dort wurden über 50 Paternoster von uns gekauft, demontiert und anschließend erfolgreich weiterveräußert.</h5>
+                        </div>
+                     </div>
+                     <div class="swiper-slide">
+                        <div class="history-card">
+                           <img src="assets/images/history2.jpg">
+                           <h5> 12 Paternoster, in kürzester Zeit von uns reibungslos demontiert und sicher abtransportiert.</h5>
+                        </div>
+                     </div>
+                     <div class="swiper-slide">
+                        <div class="history-card">
+                           <img src="assets/images/history3.jpg">
+                           <h5>Demontage von neun Modula-Liften bei der Firma Nordex in Rostock. Insgesamt mehrere tausend laufende Meter Lagerkapazität.</h5>
+                        </div>
+                     </div>
+                     <div class="swiper-slide">
+                        <div class="history-card">
+                           <img src="assets/images/history4.jpg">
+                           <h5>Dies ist ein besonderer, kombinierter Horizontal- und Vertikallift. Dieser wurde von uns erst demontiert, anschließend an einen neuen Kunden vermittelt und dort erfolgreich wieder remontiert.</h5>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- controls -->
+               <div class="history-controls">
+                  <div class="history-progress">
+                     <div class="progress-line"></div>
+                  </div>
+                  <div class="history-nav">
+                     <div class="swiper-button-prev history-prev"></div>
+                     <div class="swiper-button-next history-next"></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <section class="faq-section py-lg-100 py-50" id="häufig">
+         <div class="container">
+            <h2 class="mb-2  wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">Häufig gestellte Fragen</h2>
+            <div class="accordion faq-accordion wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s" id="faqAccordion">
+               <!-- ITEM 1 -->
+               <div class="accordion-item">
+                  <h2 class="accordion-header">
+                     <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faq1">
+                     <span class="faq-number">1.</span>
+                     <span class="faq-text">
+                     Was ist ein Paternosterregal?
+                     </span>
+                     <span class="faq-toggle"></span>
+                     </button>
+                  </h2>
+                  <div id="faq1" class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+                     <div class="accordion-body">
+                        Ein Paternosterregal ist ein automatisches Lagersystem, bei dem Regalböden oder Träger in einem vertikalen Umlauf zirkulieren. Die gewünschten Artikel werden automatisch zur Entnahmeöffnung transportiert. Dadurch lassen sich Lagerflächen deutlich effizienter nutzen und Kommissionierzeiten reduzieren.
+                     </div>
+                  </div>
+               </div>
+               <!-- ITEM 2 -->
+               <div class="accordion-item">
+                  <h2 class="accordion-header">
+                     <button class="accordion-button" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faq2">
+                     <span class="faq-number">2.</span>
+                     <span class="faq-text">
+                     Welche Vorteile bietet ein Paternoster gegenüber klassischen Regalen?</span>
+                     <span class="faq-toggle"></span>
+                     </button>
+                  </h2>
+                  <div id="faq2" class="accordion-collapse collapse show"
+                     data-bs-parent="#faqAccordion">
+                     <div class="accordion-body">
+                        Paternosterregale sparen bis zu 60–80 % Lagerfläche, da sie die Raumhöhe optimal nutzen. Außerdem verkürzen sie Laufwege, erhöhen die Kommissioniergeschwindigkeit und verbessern die Übersicht über gelagerte Artikel.
+                     </div>
+                  </div>
+               </div>
+               <!-- ITEM 3 -->
+               <div class="accordion-item">
+                  <h2 class="accordion-header">
+                     <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faq3">
+                     <span class="faq-number">3.</span>
+                     <span class="faq-text">
+                     Für welche Branchen eignen sich Paternosterregale?
+                     </span>
+                     <span class="faq-toggle"></span>
+                     </button>
+                  </h2>
+                  <div id="faq3" class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+                     <div class="accordion-body">
+                        Paternoster werden häufig in Logistikzentren, E-Commerce-Lagern, der Produktion, im Ersatzteillager sowie in Archiven eingesetzt. Überall dort, wo viele verschiedene Artikel platzsparend und schnell verfügbar gelagert werden müssen.
+                     </div>
+                  </div>
+               </div>
+               <!-- ITEM 4 -->
+               <div class="accordion-item">
+                  <h2 class="accordion-header">
+                     <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faq4">
+                     <span class="faq-number">4.</span>
+                     <span class="faq-text">
+                     Welche Traglasten und Größen sind möglich?
+                     </span>
+                     <span class="faq-toggle"></span>
+                     </button>
+                  </h2>
+                  <div id="faq4" class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+                     <div class="accordion-body">
+                        Je nach Modell und Hersteller können einzelne Träger oft zwischen 100 kg und über 500 kg aufnehmen. Höhe, Breite und Tiefe der Anlagen variieren stark und werden meist an die vorhandene Hallenhöhe und das Lagergut angepasst.
+                     </div>
+                  </div>
+               </div>
+               <!-- ITEM 5 -->
+               <div class="accordion-item">
+                  <h2 class="accordion-header">
+                     <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faq5">
+                     <span class="faq-number">5.</span>
+                     <span class="faq-text">
+                     Kann ein gebrauchter Paternoster wirtschaftlich sinnvoll sein?
+                     </span>
+                     <span class="faq-toggle"></span>
+                     </button>
+                  </h2>
+                  <div id="faq5" class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+                     <div class="accordion-body">
+                        Ja. Gebrauchte Paternoster sind häufig deutlich günstiger als Neuanlagen und bieten dennoch eine hohe Lagerleistung. Viele Systeme lassen sich demontieren, transportieren und an einem neuen Standort wieder aufbauen. Eine technische Prüfung und fachgerechte Montage sind dabei empfehlenswert.
+                     </div>
+                  </div>
+               </div>
+               <!-- ITEM 6 -->
+               <div class="accordion-item">
+                  <h2 class="accordion-header">
+                     <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faq6">
+                     <span class="faq-number">6.</span>
+                     <span class="faq-text">
+                     Welche Teile eignen sich - nur Kleinteile?
+                     </span>
+                     <span class="faq-toggle"></span>
+                     </button>
+                  </h2>
+                  <div id="faq6" class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+                     <div class="accordion-body">
+                        Nicht nur. Lagerlifte werden häufig für Kleinteile, aber auch für Werkzeuge, Langgut und Kartons eingesetzt - abhängig von Tablar-/Gerätekonfiguration.
+                     </div>
+                  </div>
+               </div>
+               <!-- ITEM 7 -->
+               <div class="accordion-item">
+                  <h2 class="accordion-header">
+                     <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faq7">
+                     <span class="faq-number">7.</span>
+                     <span class="faq-text">
+                     Können Paternosterregale mit Software gesteuert werden?
+                     </span>
+                     <span class="faq-toggle"></span>
+                     </button>
+                  </h2>
+                  <div id="faq7" class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+                     <div class="accordion-body">
+                        Ja. Moderne Paternosterregale lassen sich mit Steuerungs- und Lagerverwaltungssoftware verbinden. Dadurch können Artikelpositionen digital verwaltet, Entnahmen gesteuert und Lagerbestände automatisch erfasst werden. Viele Systeme unterstützen zudem Funktionen wie Pick-by-Light, Benutzerverwaltung oder Schnittstellen zu ERP- und Warenwirtschaftssystemen. Dadurch wird die Kommissionierung schneller, transparenter und weniger fehleranfällig.
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="text-center mt-5">
+               <a href="#" id="faqToggleBtn" class="btn btn-primary">
+               Mehr erfahren
+               </a>
+            </div>
+         </div>
+      </section>
+        <section class="pt-0 pb-lg-80 py-50 " id="netzwerk">
+         <div class="container">
+            
+                  <h2 class=" mb-3  wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">Unser Netzwerk</h2>
+                  <p class="mb-2  wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">
+                    Hier kommst du zu den interessanten Seiten unseres Netzwerks
+
+                  </p>
+            <div class="logo-grid text-center wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">
+              
+                  <div class="logo-item ">
+                     <a href="https://www.waren-ankauf.de/" target="_blank" class="client-logo-link" rel="noopener noreferrer">
+                        <div class="client-logo-box">
+                           <img src="assets/images/client-logo01.jpg" class="img-fluid mb-3" alt="">
+                           <h4 class="mb-0">Unsere Ankauf-Seite</h4>
+                        </div>
+                     </a>
+                  </div>
+                     <div class="logo-item ">
+                     <a href="http://www.palettenregal24.com/" target="_blank" class="client-logo-link" rel="noopener noreferrer">
+                        <div class="client-logo-box">
+                           <img src="assets/images/client-logo03.jpg" class="img-fluid mb-3" alt="">
+                           <h4 class="mb-0">Regale jeglicher Art</h4>
+                        </div>
+                     </a>
+                  </div>
+                   <div class="logo-item ">
+                     <a href="http://www.lagerbuehne24.com/" target="_blank" class="client-logo-link" rel="noopener noreferrer">
+                        <div class="client-logo-box">
+                           <img src="assets/images/client-logo04.jpg" class="img-fluid mb-3" alt="">
+                           <h4 class="mb-0">Praktische Lagerbühnen</h4>
+                        </div>
+                     </a>
+                  </div>
+                   <div class="logo-item ">
+                     <a href="http://www.sichtlagerkisten.de/" target="_blank" class="client-logo-link" rel="noopener noreferrer">
+                        <div class="client-logo-box">
+                           <img src="assets/images/client-logo05.jpg" class="img-fluid mb-3" alt="">
+                           <h4 class="mb-0">Lagerkästen in verschiedenen Ausführungen</h4>
+                        </div>
+                     </a>
+                  </div>
+                  <div class="logo-item ">
+                     <a href="https://www.industrie-demontage.de/" target="_blank" class="client-logo-link" rel="noopener noreferrer">
+                        <div class="client-logo-box">
+                           <img src="assets/images/client-logo02.jpg" class="img-fluid mb-3" alt="">
+                           <h4 class="mb-0">Unsere Demontage-Seite</h4>
+                        </div>
+                     </a>
+                  </div>
+                
+            </div>
+            <div class="text-center mt-5">
+               <a href="https://www.komplett-konzept.de/" target="_blank" class="btn btn-primary flash-btn">
+               Zum Online-Shop
+               </a>
+            </div>
+         </div>
+      </section>
+      <section class="contact-section  pt-0 pb-lg-80 py-50" id="kontakt">
+         <div class="container px-0">
+            <div class="contact-wrapper position-relative">
+               <div class="row align-items-center wow fadeIn" data-wow-duration="0.5s" data-wow-delay="0.5s">
+                  <!-- LEFT CONTENT -->
+                  <div class="col-lg-7 text-white">
+                     <h2 class="mb-4 text-white">
+                        Wir sind jederzeit bereit, dir zu helfen und deine Fragen zu beantworten.
+                     </h2>
+                     <p class="contact-text">
+                       Ganz gleich, welches Anliegen du hast – wir sind nur eine Nachricht entfernt und unterstützen dich gerne bei jedem Schritt.
+                     </p>
+                  </div>
+                  <!-- RIGHT FORM -->
+                  <div class="col-lg-5">
+                     <div class="contact-card">
+                        <h4 class="form-title">Nimm Kontakt auf</h4>
+                        <p class="form-desc">
+                          Lass uns ins Gespräch kommen. Schreibe uns eine Nachricht – wir melden uns schnellstmöglich bei dir.
+                        </p>
+                       <form method="post" id="contactForm">
+                           <div class="form-group">
+                              <span class="csinput-wrp">
+                                 <input type="text" class="form-control" placeholder="Vollständiger Name" id="name" name="name">
+                                 <span class="cs-inputerror " id="name-error">Bitte geben Sie Ihren vollständigen Namen ein.</span>
+                              </span>
+                           </div>
+                           <div class="form-group">
+                              <span class="csinput-wrp">
+                                 <input type="email" class="form-control" placeholder="E-Mail-Adresse" id="email" name="email" >
+                                 <span class="cs-inputerror" id="email-error">Bitte geben Sie eine gültige E-Mail-Adresse ein.</span>
+                              </span>
+                           </div>
+                           <div class="form-group">
+                              <span class="csinput-wrp">
+                                 <input type="text" class="form-control" placeholder="Betreff" id="thema" name="thema">
+                                 <span class="cs-inputerror " id="thema-error">Bitte geben Sie Ihren Betreff ein.</span>
+                              </span>
+                           </div>
+                           <div class="form-group">
+                              <span class="csinput-wrp">
+                                 <textarea placeholder="Nachricht" class="form-control" id="message" name="message"></textarea>
+                                 <span class="cs-inputerror " id="message-error">Bitte geben Sie eine Nachricht ein.</span>
+                              </span>
+                           </div>
+                           <button class="submit-btn" type="submit">Einreichen
+                           <img src="assets/images/loading-gif.gif" id="loader" style="display:none;" width="20" height="20" alt=""></button>
+
+                        </form>
+                        <div id="msg"></div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+    
+      <footer class="footer">
+         <!-- Background Video -->
+         <video autoplay muted loop playsinline class="footer-bg-video">
+            <source src="assets/images/footer-bg-video.mp4" type="video/mp4">
+         </video>
+         <div class="footer-overlay"></div>
+         <div class="container footer-content">
+            <div class="row justify-content-lg-between">
+               <div class="col-xl-4">
+                  <a href="#" class="footer-logo d-block mb-6"><img src="assets/images/logo_white.svg" class=" img-fluid" alt="logo" /></a>
+                  <div class="h2 footer-main-title text-white mb-4">Komplett Konzept Verwertungs GmbH</div>
+               </div>
+               <div class="col-xl-3 col-lg-6">
+                  <div class="footer-address-area">
+                     <h3 class="footer-title">Adresse</h3>
+                     <p class="footer-text">Dunkerstraße 29<br>46325 Borken, Deutschland</p>
+                  </div>
+                  <div class="footer-hours-area mb-4">
+    <h3 class="footer-title">Bürozeiten</h3>
+
+    <div class="hours-row">
+        <span class="day">Mo.–Fr.</span>
+        <span class="time">8:00 – 16:30</span>
+    </div>
+
+    <div class="hours-row">
+        <span class="day">Sa.</span>
+        <span class="time">9:00 – 13:00</span>
+    </div>
+</div>
+               </div>
+               <div class="col-xl-3 col-lg-6">
+                  <div class="footer-contacts-area">
+                     <h3 class="footer-title">Kontaktinformationen</h3>
+                     <ul class="contact-links">
+                        <li><img src="assets/images/email-icon.svg" class="img-fluid contact-link-icon" alt="" /><a href="mailto:info@komplett-konzept.de" class="infolink">info@komplett-konzept.de</a></li>
+                        <li><img src="assets/images/phone-icon.svg" class="img-fluid contact-link-icon" alt="" /><a href="tel:+49(0)2862587950">+49 (0) 2862 58795 0</a></li>
+                        <li><img src="assets/images/logos_whatsapp-icon.svg" class="img-fluid contact-link-icon" alt="" /><a href="https://wa.me/+4901772711119" target="_blank" >+49 (0) 177 27 111 19</a></li>
+                     </ul>
+                  </div>
+                  <div class="footer-social-area">
+                     <h3 class="footer-title">Folgen Sie uns auf</h3>
+                     <ul class="footer-social">
+                        <li><a href="https://www.facebook.com/Komplett.Konzept.GmbH/" target="_blank"><img src="assets/images/devicon_facebook.svg" alt=""></a></li>
+                        <li><a href="https://www.linkedin.com/in/mario-parlitz-77b66239/" target="_blank"><img src="assets/images/devicon_linkedin.svg" alt=""></a></li>
+                        <li><a href="https://www.instagram.com/komplettkonzept/" target="_blank"><img src="assets/images/skill-icons_instagram.svg" alt=""></a></li>
+                        <li><a href="https://www.youtube.com/@konzeptkomplett4034" target="_blank"><img src="assets/images/logos_youtube-icon.svg" alt=""></a></li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+            <div class="footer-bottom">
+               <div class="footer-copyright">Komplett Konzept © 2026. Alle Rechte vorbehalten</div>
+               <ul class="footermenu">
+                 <li class="nav-item"><a href="#Ihre">Deine Vorteile</a></li>
+                        <li class="nav-item"><a href="#funktionen">Funktionen</a></li>
+                        <li class="nav-item"><a href="#Über">Über Uns</a></li>
+                        <li class="nav-item"><a href="#wie">Zeit & Geld sparen</a></li>
+                        <li class="nav-item"><a href="#Arbeit">Men at work</a></li>
+                        <li class="nav-item"><a href="#vorteilet">Zielgruppen</a></li>
+                        <li class="nav-item"><a href="#preis">Preis</a></li>
+                        <li class="nav-item"><a href="#historie">Historie</a></li>
+                        <li class="nav-item"><a href="#häufig">FAQ</a></li>
+                        <li class="nav-item"><a href="#netzwerk">Netzwerk</a></li>
+                        <li class="nav-item"><a href="#kontakt">Kontakt</a></li>
+                        <li class="nav-item"><a href="https://www.paternosterkaufen.de/impressum.html">Impressum</a></li>
+               </ul>
+            </div>
+         </div>
+      </footer>
+      <div class="contact-fixed">
+    
+    <a href="tel:+4902862587950" class="contact-btn phone">
+        <i class="fa fa-phone"></i>
+        <span>Ruf uns an!</span>
+    </a>
+
+    <a href="mailto:info@komplett-konzept.de" class="contact-btn mail">
+        <i class="fa fa-envelope"></i>
+        <span>Schreib uns!</span>
+    </a>
+
+    <a href="https://wa.me/+4901772711119" target="_blank" class="contact-btn whatsapp">
+        <i class="fa fa-whatsapp"></i>
+        <span>Chatte mit uns!</span>
+    </a>
+
+</div>
+   <script>
+
+
+
+//submit form
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+	e.preventDefault(); // prevent page reload
+
+	// Get form values
+	const name = document.getElementById('name');
+	const email = document.getElementById('email');
+	const thema = document.getElementById('thema');
+	const message = document.getElementById('message');
+	const agreeCheckbox = document.getElementById('invalidCheck');
+	
+	const name_err = document.getElementById('name-error');
+	const email_err = document.getElementById('email-error');
+	const thema_err = document.getElementById('thema-error');
+	const message_err = document.getElementById('message-error');
+	const agreeCheckbox_err = document.getElementById('invalidCheck-error');
+	
+	
+	var form = document.getElementById('contactForm');
+	const submitBtn = form.querySelector('button[type="submit"]');
+	var loader = document.getElementById('loader');
+	
+	var valid = true;
+	var nameValid = true;
+	var emailValid = true;
+	var themaValid = true;
+	var messageValid = true
+	var checkboxValid = true
+	
+	if(name.value.trim()==''){
+		 name.classList.add('error');
+		 valid = false;
+		 nameValid = false;
+	}
+	
+	if(email.value.trim()==''){
+		 email.classList.add('error');
+		 valid = false;
+		 emailValid = false;
+	}
+	// Email Validation
+	const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+	if (!emailRegex.test(email.value.trim())) {
+		email.classList.add('error');
+		valid = false;
+		emailValid = false;
+	}
+	if(thema.value.trim()==''){
+		 thema.classList.add('error');
+		 thema.classList.add('error');
+		 valid = false;
+		 themaValid = false;
+	}
+
+	if(message.value.trim()==''){
+		 message.classList.add('error');
+		 message.classList.add('error');
+		 valid = false;
+		 messageValid = false;
+	}
+	
+	if(!valid){
+		name_err.style.display='none';
+		email_err.style.display='none';
+		thema_err.style.display='none';
+		message_err.style.display='none';
+		
+		if(!nameValid){
+			name.focus();
+			name_err.style.display='block';
+			return;
+		}
+		if(nameValid && !emailValid){
+			email.focus();
+			email_err.style.display='block';
+			return;
+		}
+		
+		if(nameValid && emailValid && !themaValid){
+			thema.focus();
+			thema_err.style.display='block';
+			return;
+		}
+		
+		if(nameValid && emailValid && themaValid && !messageValid){
+			message.focus();
+			message_err.style.display='block';
+			return;
+		}
+		if(nameValid && emailValid && themaValid && messageValid && !checkboxValid){
+			agreeCheckbox.focus();
+			agreeCheckbox_err.style.display='block';
+			return;
+		}
+		return;
+	}	
+	submitBtn.disabled = true;
+	loader.style.display = "inline-block";
+	// Create form data
+	const formData = new FormData(form);
+
+	// Send data via AJAX (using Fetch API)
+	fetch('submit_form.php', {
+		method: 'POST',
+		body: formData
+	})
+	.then(response => response.text())
+	.then(data => {
+		loader.style.display = "none";
+		submitBtn.disabled = false;
+		
+		 if (data.trim() === "success") {
+        // Show message (optional)
+        document.getElementById('msg').innerHTML =
+            '<div class="alert alert-success mt-2">Ihre Nachricht wurde erfolgreich gesendet.</div>';
+            document.getElementById("contactForm").reset();
+    } else {
+        document.getElementById('msg').innerHTML =
+            '<span style="color:red;">' + data + '</span>';
+    }
+	//	document.getElementById('msg').innerHTML = '<div class="alert alert-success mt-2">Your message has been sent successfully.</div>';
+		//ocument.getElementById('contactForm').reset();
+	})
+	.catch(error => {
+		document.getElementById('msg').innerHTML = '<span style="color:red;">Error submitting form. Please try again.</span>';
+		console.error('Error:', error);
+	});
+});
+// Hide tooltip (error message) when user types or changes input
+const fields = [
+  { input: 'name', error: 'name-error' },
+  { input: 'email', error: 'email-error' },
+  { input: 'thema', error: 'thema-error' },
+  { input: 'message', error: 'message-error' },
+  { input: 'invalidCheck', error: 'invalidCheck-error' },
+];
+
+fields.forEach(f => {
+  const inputEl = document.getElementById(f.input);
+  const errorEl = document.getElementById(f.error);
+
+  // For text inputs, hide error when user types or focuses
+  if (inputEl && errorEl) {
+	inputEl.addEventListener('input', () => {
+	  if (inputEl.value.trim() !== '') {
+		inputEl.classList.remove('error');
+		errorEl.style.display = 'none';
+	  }
+	});
+
+	// Also hide tooltip when clicking inside the box (optional)
+	inputEl.addEventListener('focus', () => {
+	  errorEl.style.display = 'none';
+	});
+  }
+
+  
+});
+</script>
+      <script src="assets/js/bootstrap.bundle.js"></script>
+      <script src="assets/js/swiper-bundle.min.js"></script>
+      <script src="assets/js/wow.min.js"></script>
+      <script src="assets/js/custom.js"></script>
+   </body>
+</html>
